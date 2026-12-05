@@ -1,79 +1,573 @@
 window.PAPER = {
-  name: "Dispatchers",
+  name: "Beyond the Game",
+  tagline: "Exploring sports through physics, math, chemistry & biology.",
+  motto: "Uncovering the science behind every move.",
   sections: [
-    { slug: "world", label: "World" },
-    { slug: "us", label: "U.S." },
-    { slug: "politics", label: "Politics" },
-    { slug: "business", label: "Business" },
-    { slug: "opinion", label: "Opinion" },
-    { slug: "tech", label: "Tech" },
-    { slug: "science", label: "Science" },
-    { slug: "health", label: "Health" },
-    { slug: "arts", label: "Arts" },
-    { slug: "sports", label: "Sports" },
+    { slug: "physics", label: "Physics" },
+    { slug: "math", label: "Math" },
+    { slug: "chemistry", label: "Chemistry" },
+    { slug: "biology", label: "Biology" },
   ],
   articles: [
+    {
+      "slug": "kinetic-determinants-basketball-posture",
+      "title": "Kinetic Determinants of Posture and Movement Strategy in Basketball",
+      "dek": "Every basketball move, from the defensive stance to the landing, is a solution to a force problem. The same forces that win the play also load the joints.",
+      "section": "biology",
+      "kicker": "Basketball · Biomechanics",
+      "byline": "Jiwoo",
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "body": [
+        {
+          "type": "analysis",
+          "label": "Abstract",
+          "paragraphs": [
+            "Basketball posture and movement strategy are best understood as task-specific solutions to kinetic constraints rather than as stylistic or purely kinematic phenomena. This paper advances the thesis that every canonical basketball action (the defensive stance, the lateral shuffle, the countermovement jump, the jump shot, the cutting manoeuvre, and the landing) reflects an attempt to optimise the magnitude, direction, and timing of the net impulse applied to the centre of mass, subject to the load tolerance of the musculoskeletal system. Drawing on Newtonian mechanics, inverse dynamics, and published force-platform and motion-capture studies, the paper examines how segmental configuration modulates ground reaction force orientation, joint moment distribution, and intersegmental energy transfer. It further argues that performance and injury risk are governed by the same kinetic variables, so that a posture which maximises mechanical output frequently amplifies tissue loading. The paper concludes by proposing an experimental design to quantify this trade-off in trained players."
+          ]
+        },
+        {
+          "type": "keywords",
+          "items": [
+            "kinetics",
+            "ground reaction force",
+            "impulse-momentum",
+            "joint moment",
+            "kinetic chain",
+            "stretch-shortening cycle",
+            "change of direction",
+            "basketball biomechanics"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "1. Introduction"
+        },
+        {
+          "type": "p",
+          "text": "Kinematics describes how a basketball player moves; kinetics explains why that movement is possible. Joint angles, velocities, and trajectories are the observable consequences of forces and moments, and a description confined to them cannot account for why elite players converge on similar postures despite differences in anthropometry."
+        },
+        {
+          "type": "p",
+          "text": "Basketball is a particularly demanding test of this proposition. The sport requires repeated maximal vertical propulsion, abrupt horizontal deceleration, multidirectional reacceleration, and precise projectile release, often within a single possession. Each demand imposes a distinct mechanical objective: maximising vertical impulse, redirecting horizontal momentum, or transmitting energy through a linked segmental system."
+        },
+        {
+          "type": "p",
+          "text": "This paper addresses one research question: how do the postures and movement strategies adopted by basketball players reflect the kinetic requirements of the task? Three sub-questions structure the analysis."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "lead": "",
+              "text": "How does body configuration alter the orientation and magnitude of the ground reaction force?"
+            },
+            {
+              "lead": "",
+              "text": "How do players redistribute joint moments and mechanical work across the hip, knee, and ankle to satisfy competing objectives?"
+            },
+            {
+              "lead": "",
+              "text": "To what extent do the kinetic conditions that enhance performance coincide with those that elevate injury risk?"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The scope is restricted to five movement classes: defensive stance and lateral shuffle, vertical jumping, the jump shot, cutting and deceleration, and landing."
+        },
+        {
+          "type": "h2",
+          "text": "2. Theoretical Framework"
+        },
+        {
+          "type": "p",
+          "text": "Four kinetic principles are sufficient to interpret every movement examined in this paper."
+        },
+        {
+          "type": "h3",
+          "text": "2.1 Ground reaction force and Newton’s second law"
+        },
+        {
+          "type": "p",
+          "text": "A player can change the motion of the centre of mass (COM) only through external forces, and on court the dominant external force is the ground reaction force (GRF). The acceleration of the COM is fixed by the vector sum of the GRF and body weight."
+        },
+        {
+          "type": "math",
+          "text": "\\sum \\vec{F} = \\vec{F}_{GRF} + m\\vec{g} = m\\,\\vec{a}_{COM}"
+        },
+        {
+          "type": "p",
+          "text": "Posture matters because it determines the direction in which the lower limb can push against the floor. A horizontally inclined force vector is available only if the foot is placed outside the vertical projection of the COM."
+        },
+        {
+          "type": "h3",
+          "text": "2.2 The impulse-momentum relationship"
+        },
+        {
+          "type": "p",
+          "text": "The change in a player’s momentum equals the time integral of the net force, not its peak value."
+        },
+        {
+          "type": "math",
+          "text": "\\vec{J} = \\int_{t_1}^{t_2} \\sum \\vec{F}\\,dt = m\\,\\Delta\\vec{v}_{COM}"
+        },
+        {
+          "type": "p",
+          "text": "Two strategies therefore produce the same velocity change: a large force over a brief contact, or a moderate force over a prolonged one. Basketball imposes severe time pressure, so players are frequently driven towards the first solution, which raises peak tissue loading."
+        },
+        {
+          "type": "h3",
+          "text": "2.3 Joint moments and inverse dynamics"
+        },
+        {
+          "type": "p",
+          "text": "The GRF generates an external moment about each joint equal to the product of the force and its perpendicular distance from the joint centre. Muscles must supply an equal and opposite internal moment."
+        },
+        {
+          "type": "math",
+          "text": "M_{joint} = \\vec{r} \\times \\vec{F}_{GRF}, \\qquad P_{joint} = M_{joint}\\,\\omega_{joint}"
+        },
+        {
+          "type": "p",
+          "text": "Because posture alters the moment arm r, small changes in trunk inclination or knee flexion redistribute demand between the hip extensors, knee extensors, and plantar flexors. Joint power, the product of moment and angular velocity, indicates whether a muscle group is generating energy (concentric) or absorbing it (eccentric)."
+        },
+        {
+          "type": "h3",
+          "text": "2.4 The kinetic chain and stability"
+        },
+        {
+          "type": "p",
+          "text": "The body behaves as a linked multi-segment system in which energy generated proximally is transferred distally through intersegmental reaction forces. Static stability depends on the relationship between the COM and the base of support: a lower COM and a wider base increase the angular displacement required to topple the body, at the cost of a longer path to initiate movement. Much of basketball posture can be read as a negotiated compromise between stability and mobility."
+        },
+        {
+          "type": "h2",
+          "text": "3. Defensive Stance and Lateral Movement"
+        },
+        {
+          "type": "p",
+          "text": "The defensive stance is a posture of kinetic readiness: it pre-positions the lower limb to deliver horizontal impulse in an unpredictable direction with minimal delay."
+        },
+        {
+          "type": "p",
+          "text": "Three features of the stance carry mechanical significance."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "lead": "Lowered centre of mass.",
+              "text": "Flexion at the hip, knee, and ankle places the extensor musculature at lengths from which force can be developed immediately, removing the need for a preparatory countermovement."
+            },
+            {
+              "lead": "Widened base of support.",
+              "text": "A stance wider than the shoulders positions each foot lateral to the COM, so that the push-off limb can direct the GRF medially and horizontally."
+            },
+            {
+              "lead": "Inclined shank.",
+              "text": "A laterally inclined tibia aligns the resultant GRF with the long axis of the limb, raising the horizontal component of force without a proportional increase in frontal-plane knee moment."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Force-platform evidence supports an asymmetric division of labour between the limbs. In a study of the lateral-rear defensive shuffle, the pivotal (non-leaving) foot produced the larger vertical and horizontal GRF, and continued to drive the body after the other foot had left the ground (Chang, Chang, & Li, 2008). The trail limb therefore functions as the primary propulsive strut, while the lead limb repositions the base of support."
+        },
+        {
+          "type": "p",
+          "text": "Lateral shuffling also exposes the limb to substantial shear loading. Footwear research on university players has noted that court-shoe design has prioritised vertical GRF attenuation while horizontal shear forces during shuffling and cutting have received comparatively little attention (PeerJ, 2017). This supports the claim that the horizontal force component, not the vertical, is the defining kinetic variable of defensive movement."
+        },
+        {
+          "type": "p",
+          "text": "The coaching instruction to “stay low” is thus a kinetic prescription. A defender who rises between shuffles lengthens the time required to reorient the GRF vector, and concedes impulse to the attacker."
+        },
+        {
+          "type": "h2",
+          "text": "4. Vertical Jumping"
+        },
+        {
+          "type": "p",
+          "text": "Jump height is determined entirely by the net vertical impulse delivered before take-off, which makes the jump the clearest illustration of the impulse-momentum relationship in basketball."
+        },
+        {
+          "type": "math",
+          "text": "h = \\frac{v_{TO}^{2}}{2g}, \\qquad v_{TO} = \\frac{1}{m}\\int_{0}^{t_{TO}} \\left(F_{z}(t) - mg\\right)dt"
+        },
+        {
+          "type": "p",
+          "text": "The countermovement that precedes almost every basketball jump serves this objective in three ways. It lengthens the distance over which force is applied, it allows the extensors to reach a high level of active force before shortening begins, and it stores elastic strain energy in the muscle-tendon unit. Together these mechanisms constitute the stretch-shortening cycle: a rapid eccentric phase, a brief amortisation phase, and an explosive concentric phase (jump-fatigue study, PMC10351699)."
+        },
+        {
+          "type": "p",
+          "text": "Players do not solve this problem identically. An analysis of a large cohort of NBA players identified distinct downward-phase strategies, and observed that the velocity and range of lower-limb joint motion during the descent influence the efficiency of the stretch-shortening cycle and the potentiation of concentric force (Rauch et al., 2020). A shallow, rapid countermovement favours a short time to take-off; a deep, slower one favours total impulse."
+        },
+        {
+          "type": "p",
+          "text": "Playing position modulates the strategy. In professional male players, centres displayed greater braking impulse, mean force, and mean power than guards during the eccentric phase of the countermovement jump (Cabarkapa et al., 2023). Greater body mass demands a larger braking impulse to arrest the same downward velocity, which is a direct consequence of the impulse-momentum relationship."
+        },
+        {
+          "type": "p",
+          "text": "The tactical implication is that jump strategy is context-dependent. A rebounder contesting a ball under time pressure benefits from a truncated countermovement, whereas an uncontested dunk permits a deeper descent and a longer impulse."
+        },
+        {
+          "type": "h2",
+          "text": "5. The Jump Shot"
+        },
+        {
+          "type": "p",
+          "text": "The jump shot is a problem of energy transmission rather than energy generation: the lower limbs produce most of the mechanical work, and the upper limb must deliver a controlled fraction of it to the ball with minimal variability."
+        },
+        {
+          "type": "p",
+          "text": "The governing concept is proximal-to-distal sequencing. In multi-joint throwing actions, proximal segments initiate the movement and the sequence then progresses distally, an arrangement that is mechanically advantageous because most muscle mass lies close to the trunk (Kinesiology study of cadet guards). Each segment reaches peak angular velocity as its proximal neighbour decelerates, so that momentum is passed along the chain towards the wrist and fingers."
+        },
+        {
+          "type": "p",
+          "text": "Shooting distance alters the kinetic contribution of the lower limb. A vector-coding study of university players found that, as shooting distance increased, lower-limb coordination during the jump phase trended towards greater distal (knee and ankle) dominancy (Feng et al., 2026). Longer shots require a higher release velocity, and the additional impulse is sourced from the legs rather than from a restructured arm action."
+        },
+        {
+          "type": "p",
+          "text": "Two observations qualify this account."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "lead": "Redundancy.",
+              "text": "Many combinations of release angle and velocity produce a successful shot. Work on release parameters describes the shooter as navigating a solution space while balancing motor variability against error minimisation (release-parameter study, PMC8256521)."
+            },
+            {
+              "lead": "A gap in joint-level kinetics.",
+              "text": "Research on the jump shot has concentrated on kinematics, and joint-level kinetic data across distances remain relatively scarce (PeerJ, 2026)."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The postural conventions of shooting (a vertical trunk, an elbow aligned beneath the ball, and release near the apex of the jump) can be interpreted kinetically. They reduce the off-axis moments that the shoulder and trunk must counteract, and they place the release at the instant when vertical COM velocity approaches zero, which minimises the transfer of whole-body velocity error to the ball."
+        },
+        {
+          "type": "h2",
+          "text": "6. Cutting and Deceleration"
+        },
+        {
+          "type": "p",
+          "text": "A change of direction is a two-stage impulse problem: the player must first remove momentum in the original direction and then generate momentum in the new one, and the strategy chosen determines how that braking demand is distributed across successive foot contacts."
+        },
+        {
+          "type": "math",
+          "text": "\\vec{J}_{required} = m\\left(\\vec{v}_{exit} - \\vec{v}_{approach}\\right)"
+        },
+        {
+          "type": "p",
+          "text": "The required impulse grows with both approach speed and cutting angle. A review of the literature concludes that the biomechanical demands of a directional change depend on angle and velocity, and that an angle-velocity trade-off exists in which faster approaches compromise execution of the intended cut (Dos’Santos et al., 2018)."
+        },
+        {
+          "type": "p",
+          "text": "Skilled players resolve this by braking early. The penultimate foot contact has been characterised as a preparatory step whose braking characteristics play an integral role in deceleration before directional changes of 60 degrees or more (Dos’Santos, Thomas, Comfort, & Jones, 2019). Distributing the braking impulse over two contacts lowers the force that the final plant limb must absorb."
+        },
+        {
+          "type": "p",
+          "text": "The associated postural adjustments are kinetically coherent."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "lead": "",
+              "text": "Posterior lean and lowered COM during the penultimate step place the foot ahead of the COM, orienting the GRF posteriorly to maximise braking impulse."
+            },
+            {
+              "lead": "",
+              "text": "Lateral foot placement on the plant step creates the medially directed GRF that redirects the COM."
+            },
+            {
+              "lead": "",
+              "text": "Trunk lean towards the new direction shortens the frontal-plane moment arm of the GRF about the knee."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Decision time constrains the strategy. In pre-planned cuts athletes can brake during the penultimate step, reducing demand on the final step, whereas limited planning time in reactive cuts alters the preparatory strategy (PubMed 37648221). Basketball cutting is predominantly reactive, which implies that laboratory studies of pre-planned cuts may underestimate final-step loading in match conditions."
+        },
+        {
+          "type": "h2",
+          "text": "7. Landing"
+        },
+        {
+          "type": "p",
+          "text": "Landing inverts the mechanical objective of jumping: the kinetic energy acquired in flight must be dissipated by eccentric joint work, and posture at ground contact determines which tissues perform that work."
+        },
+        {
+          "type": "math",
+          "text": "E_{k} = \\tfrac{1}{2}mv^{2} = \\sum_{j} \\int M_{j}\\,\\omega_{j}\\,dt \\quad (\\text{hip, knee, ankle})"
+        },
+        {
+          "type": "p",
+          "text": "A flexed, compliant landing extends the time over which momentum is arrested and lowers peak GRF. A stiff landing, with limited knee flexion, shortens that time and concentrates load in passive structures."
+        },
+        {
+          "type": "p",
+          "text": "The injury literature is consistent on this point. A systematic review of noncontact ACL risk factors reported that knee biomechanics were associated with increased ACL loading in every study that assessed them, with decreased knee flexion angles producing greater loading, and that trunk motion also affected loading risk in most studies examining it (systematic review, PMC11826863)."
+        },
+        {
+          "type": "p",
+          "text": "The loading mechanism is multiplanar. A review of three-dimensional knee loads identifies the highest-risk scenario as a single-leg manoeuvre combining a large knee flexion moment resisted by muscle, joint compression, internal tibial torque, and a knee abduction moment, and regards anterior tibial shear as the primary loading mechanism (ACL loading review, PMC9097243)."
+        },
+        {
+          "type": "p",
+          "text": "Basketball landings are rarely the controlled bilateral drops studied in laboratories. Players land on one limb after contact, with the trunk displaced and attention directed at the ball, conditions under which the protective, flexed strategy is hardest to execute. Landing posture is therefore the movement in which the gap between optimal and achievable kinetics is widest."
+        },
+        {
+          "type": "h2",
+          "text": "8. Discussion"
+        },
+        {
+          "type": "p",
+          "text": "Across all five movement classes, posture functions as the control variable through which players regulate the direction, magnitude, and duration of force application."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Movement",
+            "Primary kinetic objective",
+            "Postural or strategic solution",
+            "Principal cost"
+          ],
+          "rows": [
+            [
+              "Defensive stance and shuffle",
+              "Rapid horizontal impulse in an unknown direction",
+              "Low COM, wide base, inclined shank",
+              "Sustained extensor demand; shear loading"
+            ],
+            [
+              "Vertical jump",
+              "Maximal net vertical impulse",
+              "Countermovement tuned in depth and speed",
+              "Longer time to take-off"
+            ],
+            [
+              "Jump shot",
+              "Controlled energy transfer to the ball",
+              "Proximal-to-distal sequencing; release near apex",
+              "Sensitivity to timing errors"
+            ],
+            [
+              "Cutting",
+              "Redirection of horizontal momentum",
+              "Early braking on the penultimate step; trunk lean",
+              "Frontal-plane knee moments on the plant limb"
+            ],
+            [
+              "Landing",
+              "Dissipation of kinetic energy",
+              "Hip and knee flexion to prolong braking",
+              "Greater eccentric muscular work"
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "8.1 The performance-injury trade-off"
+        },
+        {
+          "type": "p",
+          "text": "The central finding is that performance and injury risk are expressions of the same kinetic quantities. A shorter ground contact improves cutting speed but requires higher peak force; a stiffer landing permits a faster second jump but reduces energy absorption by muscle. Technique coaching should therefore be framed as load redistribution, not load elimination."
+        },
+        {
+          "type": "h3",
+          "text": "8.2 Limitations"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "lead": "",
+              "text": "This paper is a narrative synthesis, not a systematic review, and the source selection is not exhaustive."
+            },
+            {
+              "lead": "",
+              "text": "Several cited studies used small samples; the defensive-shuffle study tested three players and reported no inferential statistics."
+            },
+            {
+              "lead": "",
+              "text": "Much of the change-of-direction and ACL evidence derives from soccer or mixed-sport cohorts and is extrapolated to basketball."
+            },
+            {
+              "lead": "",
+              "text": "Laboratory tasks are largely pre-planned and unopposed, which limits ecological validity."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "8.3 Proposed methodology"
+        },
+        {
+          "type": "p",
+          "text": "A cross-sectional laboratory study could test the framework directly."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "lead": "Participants:",
+              "text": "trained basketball players, stratified by playing position."
+            },
+            {
+              "lead": "Instrumentation:",
+              "text": "floor-embedded force platforms synchronised with three-dimensional motion capture, with joint moments and powers obtained by inverse dynamics."
+            },
+            {
+              "lead": "Tasks:",
+              "text": "lateral shuffle, countermovement jump, jump shots at several distances, pre-planned and reactive cuts, and single-leg landing."
+            },
+            {
+              "lead": "Manipulation:",
+              "text": "stance height and width in the defensive task; countermovement depth in the jump; stimulus timing in the cut."
+            },
+            {
+              "lead": "Outcomes:",
+              "text": "directional impulse, contact time, peak joint moments, and joint work distribution, analysed across the full time series."
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "9. Conclusion"
+        },
+        {
+          "type": "p",
+          "text": "Basketball posture is the visible form of an underlying kinetic strategy. The low defensive stance, the tuned countermovement, the sequenced shooting action, the early-braking cut, and the flexed landing each represent a solution to a specific impulse, moment, or energy-transfer problem under the time constraints of play. Because the variables that determine performance also determine tissue loading, the most valuable direction for future research is the quantification of that trade-off in reactive, basketball-specific tasks."
+        },
+        {
+          "type": "h2",
+          "text": "References"
+        },
+        {
+          "type": "p",
+          "text": "Entries are listed with the details confirmed from each source page; author lists and volume numbers marked as incomplete should be completed in the required citation style before submission."
+        },
+        {
+          "type": "refs",
+          "items": [
+            {
+              "title": "Cabarkapa, D., et al. (2023). Position-specific differences in countermovement vertical jump force-time metrics in professional male basketball players. Frontiers in Sports and Active Living, 5, 1218234."
+            },
+            {
+              "title": "Chang, Y.-T., Chang, J.-H., & Li, Y.-S. (2008). Ground reaction force analysis for different feet position in basketball defensive-shuffle. ISBS Conference Proceedings, Seoul."
+            },
+            {
+              "title": "Dos’Santos, T., et al. (2018). The effect of angle and velocity on change of direction biomechanics: An angle-velocity trade-off. Sports Medicine. (Author list incomplete.)"
+            },
+            {
+              "title": "Dos’Santos, T., Thomas, C., Comfort, P., & Jones, P. A. (2019). Role of the penultimate foot contact during change of direction: Implications on performance and risk of injury. Strength and Conditioning Journal.",
+              "url": "https://doi.org/10.1519/SSC.0000000000000395"
+            },
+            {
+              "title": "Feng, Z., Xie, Z., Huang, Z., Huang, W., Mi, X., & Li, G. (2026). Lower-limb coordination adaptations to shooting distance in basketball: An exploratory angular velocity-based vector coding study. Frontiers in Bioengineering and Biotechnology.",
+              "url": "https://doi.org/10.3389/fbioe.2025.1730129"
+            },
+            {
+              "title": "Rauch, J., Leidersdorf, E., Reeves, T., Borkan, L., Elliott, M., & Ugrinowitsch, C. (2020). Different movement strategies in the countermovement jump amongst a large cohort of NBA players. PMID 32887399."
+            },
+            {
+              "title": "Do rotational shear-cushioning shoes influence horizontal ground reaction forces and perceived comfort during basketball cutting maneuvers? (2017). PeerJ. (Authors to be added.)",
+              "url": "https://doi.org/10.7717/peerj.4086"
+            },
+            {
+              "title": "Effects of playing experience on joint kinetics and ball-release velocity in mid- and long-range basketball jump shots (2026). PeerJ, 14, e20757. (Authors to be added.)"
+            },
+            {
+              "title": "Jump-shot study of cadet guards and the proximal-distal principle. Kinesiology. (Title, authors, and year to be confirmed.)"
+            },
+            {
+              "title": "Release-parameter study of free throws and three-point shots. PMC8256521. (Full citation to be added.)"
+            },
+            {
+              "title": "Countermovement and drop jump force-time changes after a fatiguing sprint protocol in recreational basketball players. PMC10351699. (Full citation to be added.)"
+            },
+            {
+              "title": "Preplanned versus reactive side-step cutting: deceleration in the penultimate and final steps. PMID 37648221. (Full citation to be added.)"
+            },
+            {
+              "title": "Systematic review of biomechanical risk factors for noncontact ACL injury and knee loading. PMC11826863. (Full citation to be added.)"
+            },
+            {
+              "title": "Review of three-dimensional knee loading mechanisms of the ACL. PMC9097243. (Full citation to be added.)"
+            }
+          ]
+        }
+      ]
+    },
     {
       slug: "f1-2026-aerodynamics-in-ten-pictures",
       title: "F1’s Aerodynamic Reset, in Ten Pictures",
       dek: "Smaller cars, wings that move, a flatter floor, and an FIA already planning what replaces it all in 2030.",
-      section: "sports",
-      kicker: "Formula 1",
+      section: "physics",
+      kicker: "Formula 1 · Aerodynamics",
       byline: "Staff",
       publishedAt: "2026-11-28T12:00:00.000Z",
-      image: "hero.svg",
+      image: "img/f1/hero.svg",
       imageAlt: "Side view of a 2026 Formula 1 car with airflow lines passing over it",
-      imageCaption: "Diagrams: Dispatchers. Figures from Formula 1, Pirelli and the FIA as reported by the outlets listed at the end.",
+      imageCaption: "Diagrams: Beyond the Game. Figures from Formula 1, Pirelli and the FIA as reported by the outlets listed at the end.",
       lead: true,
       body: [
         {
           type: "figure",
-          src: "01-dimensions.svg",
+          src: "img/f1/01-dimensions.svg",
           alt: "Top view of a 2026 F1 car over a slightly larger dashed 2025 outline",
         },
         {
           type: "figure",
-          src: "02-weight.svg",
+          src: "img/f1/02-weight.svg",
           alt: "Bar chart: minimum weight 800 kg in 2025, 768 kg in 2026",
         },
         {
           type: "figure",
-          src: "03-tyres.svg",
+          src: "img/f1/03-tyres.svg",
           alt: "Front and rear tyres shown head-on, each narrower than its 2025 outline",
         },
         {
           type: "figure",
-          src: "04-floor.svg",
+          src: "img/f1/04-floor.svg",
           alt: "Rear cross-sections: 2025 floor with deep tunnels, 2026 flatter floor",
         },
         {
           type: "figure",
-          src: "05-front-wing.svg",
+          src: "img/f1/05-front-wing.svg",
           alt: "Two top views of a front corner: 2025 airflow thrown outward, 2026 airflow turned inward",
         },
         {
           type: "figure",
-          src: "06-corner-mode.svg",
+          src: "img/f1/06-corner-mode.svg",
           alt: "Side view of a 2026 car with front and rear wing flaps closed, arrows pushing the car down",
         },
         {
           type: "figure",
-          src: "07-straight-mode.svg",
+          src: "img/f1/07-straight-mode.svg",
           alt: "Side view of a 2026 car with front and rear wing flaps flattened and smooth airflow",
         },
         {
           type: "figure",
-          src: "08-overtake-mode.svg",
+          src: "img/f1/08-overtake-mode.svg",
           alt: "Two cars less than one second apart; the chasing car gets 0.5 megajoules of extra energy",
         },
         {
           type: "figure",
-          src: "09-qatar.svg",
+          src: "img/f1/09-qatar.svg",
           alt: "57 lap blocks: two 27-lap stints cover 54 laps, leaving 3, so two stops are needed",
         },
         {
           type: "figure",
-          src: "10-2030.svg",
+          src: "img/f1/10-2030.svg",
           alt: "Timeline from DRS in 2025 to active aero in 2026 to a proposed push-to-pass system in 2030",
         },
         { type: "h2", text: "Sources" },
@@ -104,12 +598,12 @@ window.PAPER = {
       slug: "physics-of-a-baseball-pitch",
       title: "The Physics That Steers a Baseball Pitch",
       dek: "A pitch looks like talent. After release, it is a short, measurable argument among gravity, drag, and spin.",
-      section: "science",
-      kicker: "Physics",
+      section: "physics",
+      kicker: "Baseball",
       byline: "Staff",
       publishedAt: "2026-10-10T12:00:00.000Z",
       image:
-        "pitch.jpg",
+        "img/pitch.jpg",
       imageAlt: "A baseball in midair above a field",
       imageCaption: "From the kinetic chain to the wake behind the ball, the path is built twice: once by the body, then by air.",
       lead: true,

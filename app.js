@@ -15,8 +15,10 @@
     return `
       <header class="masthead">
         <div class="wrap">
-          <div class="mast-top"><span>${today}</span><span class="edition">Today’s Paper</span></div>
+          <div class="mast-top"><span>${today}</span><span class="edition">The science of sport</span></div>
           <a class="brand" href="#">${esc(P.name)}</a>
+          ${P.tagline ? `<p class="tagline">${esc(P.tagline)}</p>` : ""}
+          ${P.motto ? `<p class="motto">${esc(P.motto)}</p>` : ""}
         </div>
         <nav class="nav" aria-label="Sections"><div class="wrap"><ul>
           ${P.sections
@@ -29,7 +31,7 @@
   const card = (a) => `
     <article class="card">
       <a href="#article-${a.slug}">
-        ${a.image ? `<img src="${esc(a.image)}" alt="${esc(a.imageAlt || "")}" loading="lazy" style="aspect-ratio:3/2;object-fit:cover;width:100%;margin-bottom:10px" />` : ""}
+        ${a.image ? `<img src="${esc(a.image)}" alt="${esc(a.imageAlt || "")}" loading="lazy" style="aspect-ratio:16/9;object-fit:cover;width:100%;margin-bottom:10px" />` : ""}
         <div class="kicker">${esc(a.kicker || sectionLabel(a.section))}</div>
         <h3>${esc(a.title)}</h3>
         <p>${esc(a.dek || "")}</p>
@@ -90,7 +92,16 @@
       case "terms":
         return `<dl class="terms">${b.items.map((t) => `<dt id="${esc(t.id)}">${esc(t.term)}</dt><dd>${esc(t.definition)}</dd>`).join("")}</dl>`;
       case "refs":
-        return `<ol class="refs">${b.items.map((r) => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a></li>`).join("")}</ol>`;
+        return `<ol class="refs">${b.items.map((r) => `<li>${r.url
+          ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a>`
+          : esc(r.title)}</li>`).join("")}</ol>`;
+      case "list": {
+        const tag = b.ordered ? "ol" : "ul";
+        return `<${tag} class="prose-list">${b.items.map((it) => `<li>${
+          it.lead ? `<strong>${esc(it.lead)}</strong> ` : ""}${esc(it.text)}</li>`).join("")}</${tag}>`;
+      }
+      case "keywords":
+        return `<div class="keywords"><span>Keywords</span> ${b.items.map(esc).join(" · ")}</div>`;
       default: return "";
     }
   }

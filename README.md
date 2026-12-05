@@ -1,6 +1,8 @@
-# Dispatchers
+# Beyond the Game
 
-A small newspaper-style static site. The lead story explains the physics of a baseball pitch.
+Exploring sports through physics, math, chemistry & biology. Uncovering the science behind every move.
+
+A small newspaper-style static site with sections for Physics, Math, Chemistry and Biology.
 
 - `index.html`: the page shell
 - `articles.js`: all site content (sections and articles)
