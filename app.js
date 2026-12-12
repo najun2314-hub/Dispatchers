@@ -100,6 +100,17 @@
         return `<${tag} class="prose-list">${b.items.map((it) => `<li>${
           it.lead ? `<strong>${esc(it.lead)}</strong> ` : ""}${esc(it.text)}</li>`).join("")}</${tag}>`;
       }
+      case "gallery":
+        return `<section class="gallery" aria-label="${esc(b.label || "Gallery")}">
+          <div class="gallery-head">
+            <span class="gallery-label">${esc(b.label || "")}</span>
+            <span class="gallery-count" aria-live="polite">1 / ${b.images.length}</span>
+            <button type="button" class="gallery-btn" data-dir="-1" aria-label="Previous card">←</button>
+            <button type="button" class="gallery-btn" data-dir="1" aria-label="Next card">→</button>
+          </div>
+          <div class="gallery-track" tabindex="0">${b.images.map((im, i) =>
+            `<figure class="gallery-slide"><img src="${esc(im.src)}" alt="${esc(im.alt || "")}" width="1080" height="1350" loading="${i < 2 ? "eager" : "lazy"}" /></figure>`).join("")}</div>
+        </section>`;
       case "keywords":
         return `<div class="keywords"><span>Keywords</span> ${b.items.map(esc).join(" · ")}</div>`;
       default: return "";
@@ -146,7 +157,37 @@
         throwOnError: false,
       });
     }
+    app.querySelectorAll(".gallery").forEach(wireGallery);
     window.scrollTo(0, 0);
+  }
+
+  function wireGallery(g) {
+    const track = g.querySelector(".gallery-track");
+    const slides = [...track.children];
+    const count = g.querySelector(".gallery-count");
+    const current = () => {
+      const left = track.scrollLeft;
+      let best = 0;
+      slides.forEach((s, i) => {
+        if (Math.abs(s.offsetLeft - track.offsetLeft - left) < Math.abs(slides[best].offsetLeft - track.offsetLeft - left)) best = i;
+      });
+      return best;
+    };
+    const go = (dir) => {
+      const i = Math.max(0, Math.min(slides.length - 1, current() + dir));
+      count.textContent = `${i + 1} / ${slides.length}`;
+      track.scrollTo({ left: slides[i].offsetLeft - track.offsetLeft, behavior: "smooth" });
+    };
+    g.querySelectorAll(".gallery-btn").forEach((b) => b.addEventListener("click", () => go(Number(b.dataset.dir))));
+    track.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") { e.preventDefault(); go(1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
+    });
+    let t;
+    track.addEventListener("scroll", () => {
+      clearTimeout(t);
+      t = setTimeout(() => { count.textContent = `${current() + 1} / ${slides.length}`; }, 60);
+    });
   }
 
   document.getElementById("year").textContent = new Date().getFullYear();

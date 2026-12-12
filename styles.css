@@ -96,7 +96,7 @@ img { max-width: 100%; display: block; }
 .nav a:hover, .nav a.active { color: var(--ink); box-shadow: inset 0 -2px 0 var(--accent); }
 
 /* Front page */
-.front { padding: 28px 0 56px; }
+.front { padding-block: 28px 56px; }
 .lead-story {
   display: grid; grid-template-columns: 1.1fr 1fr; gap: 32px; align-items: center;
   padding-bottom: 32px; border-bottom: 1px solid var(--rule);
@@ -135,7 +135,7 @@ img { max-width: 100%; display: block; }
 .section-head h1 { font-family: var(--display); font-size: 40px; margin: 0; }
 
 /* Article */
-.article { padding: 32px 0 64px; }
+.article { padding-block: 32px 64px; }
 .article-head { max-width: 760px; margin: 0 auto; text-align: center; }
 .article-head h1 {
   font-family: var(--display); font-weight: 700;
@@ -229,3 +229,22 @@ img { max-width: 100%; display: block; }
   font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase;
   color: var(--accent); margin-right: 6px;
 }
+
+/* Card-news gallery: horizontal snap scroller */
+.gallery { margin: 0 0 2em; }
+.gallery-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-family: var(--sans); }
+.gallery-label { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); margin-right: auto; }
+.gallery-count { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.gallery-btn {
+  width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--rule);
+  background: var(--paper); color: var(--ink); font-size: 18px; cursor: pointer;
+}
+.gallery-btn:hover { border-color: var(--ink); }
+.gallery-btn:focus-visible, .gallery-track:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.gallery-track {
+  display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
+  scroll-behavior: smooth; overscroll-behavior-x: contain; padding-bottom: 6px;
+}
+.gallery-slide { flex: 0 0 min(100%, 440px); min-width: 0; margin: 0; scroll-snap-align: start; }
+.gallery-slide img { width: 100%; height: auto; display: block; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) { .gallery-track { scroll-behavior: auto; } }

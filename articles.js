@@ -19,6 +19,60 @@ window.PAPER = {
       "publishedAt": "2026-12-05T12:00:00.000Z",
       "body": [
         {
+          "type": "gallery",
+          "label": "카드뉴스 · 한국어 요약",
+          "images": [
+            {
+              "src": "card-01.png",
+              "alt": "01 표지: 농구의 모든 움직임은 힘의 문제다"
+            },
+            {
+              "src": "card-02.png",
+              "alt": "02 논지: 자세는 스타일이 아니라 힘의 문제에 대한 해답이다"
+            },
+            {
+              "src": "card-03.png",
+              "alt": "03 원리 1·2: 지면반력과 뉴턴 제2법칙, 충격량-운동량 관계"
+            },
+            {
+              "src": "card-04.png",
+              "alt": "04 원리 3·4: 관절 모멘트와 역동역학, 키네틱 체인과 안정성"
+            },
+            {
+              "src": "card-05.png",
+              "alt": "05 수비 자세: 낮은 질량중심, 넓은 기저면, 기울어진 정강이"
+            },
+            {
+              "src": "card-06.png",
+              "alt": "06 사이드 셔플: 밀어주는 건 앞발이 아니라 남아 있는 뒷발"
+            },
+            {
+              "src": "card-07.png",
+              "alt": "07 수직 점프: 점프 높이는 이륙 전 순수직 충격량이 정한다"
+            },
+            {
+              "src": "card-08.png",
+              "alt": "08 점프슛: 근위에서 원위로, 공까지 에너지를 정확히 전달하는 기술"
+            },
+            {
+              "src": "card-09.png",
+              "alt": "09 커팅과 감속: 끝에서 두 번째 발로 먼저 감속한다"
+            },
+            {
+              "src": "card-10.png",
+              "alt": "10 착지: 굽힌 착지와 뻣뻣한 착지, 무릎을 덜 굽힐수록 ACL 부하 증가"
+            },
+            {
+              "src": "card-11.png",
+              "alt": "11 요약: 다섯 동작의 핵심 목표, 자세·전략 해법, 대가"
+            },
+            {
+              "src": "card-12.png",
+              "alt": "12 결론: 경기를 이기게 하는 힘이 관절을 다치게 하는 힘이다"
+            }
+          ]
+        },
+        {
           "type": "analysis",
           "label": "Abstract",
           "paragraphs": [
@@ -515,59 +569,59 @@ window.PAPER = {
       kicker: "Formula 1 · Aerodynamics",
       byline: "Staff",
       publishedAt: "2026-11-28T12:00:00.000Z",
-      image: "img/f1/hero.svg",
+      image: "hero.svg",
       imageAlt: "Side view of a 2026 Formula 1 car with airflow lines passing over it",
       imageCaption: "Diagrams: Beyond the Game. Figures from Formula 1, Pirelli and the FIA as reported by the outlets listed at the end.",
       lead: true,
       body: [
         {
           type: "figure",
-          src: "img/f1/01-dimensions.svg",
+          src: "01-dimensions.svg",
           alt: "Top view of a 2026 F1 car over a slightly larger dashed 2025 outline",
         },
         {
           type: "figure",
-          src: "img/f1/02-weight.svg",
+          src: "02-weight.svg",
           alt: "Bar chart: minimum weight 800 kg in 2025, 768 kg in 2026",
         },
         {
           type: "figure",
-          src: "img/f1/03-tyres.svg",
+          src: "03-tyres.svg",
           alt: "Front and rear tyres shown head-on, each narrower than its 2025 outline",
         },
         {
           type: "figure",
-          src: "img/f1/04-floor.svg",
+          src: "04-floor.svg",
           alt: "Rear cross-sections: 2025 floor with deep tunnels, 2026 flatter floor",
         },
         {
           type: "figure",
-          src: "img/f1/05-front-wing.svg",
+          src: "05-front-wing.svg",
           alt: "Two top views of a front corner: 2025 airflow thrown outward, 2026 airflow turned inward",
         },
         {
           type: "figure",
-          src: "img/f1/06-corner-mode.svg",
+          src: "06-corner-mode.svg",
           alt: "Side view of a 2026 car with front and rear wing flaps closed, arrows pushing the car down",
         },
         {
           type: "figure",
-          src: "img/f1/07-straight-mode.svg",
+          src: "07-straight-mode.svg",
           alt: "Side view of a 2026 car with front and rear wing flaps flattened and smooth airflow",
         },
         {
           type: "figure",
-          src: "img/f1/08-overtake-mode.svg",
+          src: "08-overtake-mode.svg",
           alt: "Two cars less than one second apart; the chasing car gets 0.5 megajoules of extra energy",
         },
         {
           type: "figure",
-          src: "img/f1/09-qatar.svg",
+          src: "09-qatar.svg",
           alt: "57 lap blocks: two 27-lap stints cover 54 laps, leaving 3, so two stops are needed",
         },
         {
           type: "figure",
-          src: "img/f1/10-2030.svg",
+          src: "10-2030.svg",
           alt: "Timeline from DRS in 2025 to active aero in 2026 to a proposed push-to-pass system in 2030",
         },
         { type: "h2", text: "Sources" },
@@ -603,7 +657,7 @@ window.PAPER = {
       byline: "Staff",
       publishedAt: "2026-10-10T12:00:00.000Z",
       image:
-        "img/pitch.jpg",
+        "pitch.jpg",
       imageAlt: "A baseball in midair above a field",
       imageCaption: "From the kinetic chain to the wake behind the ball, the path is built twice: once by the body, then by air.",
       lead: true,
