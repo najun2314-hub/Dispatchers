@@ -20,55 +20,55 @@ window.PAPER = {
       "body": [
         {
           "type": "gallery",
-          "label": "카드뉴스 · 한국어 요약",
+          "label": "Card news · Summary",
           "images": [
             {
-              "src": "card-01.png",
-              "alt": "01 표지: 농구의 모든 움직임은 힘의 문제다"
+              "src": "card-en-01.png",
+              "alt": "01 Cover: Every move in basketball is a force problem"
             },
             {
-              "src": "card-02.png",
-              "alt": "02 논지: 자세는 스타일이 아니라 힘의 문제에 대한 해답이다"
+              "src": "card-en-02.png",
+              "alt": "02 Thesis: Posture isn't style, it's the answer to a force problem"
             },
             {
-              "src": "card-03.png",
-              "alt": "03 원리 1·2: 지면반력과 뉴턴 제2법칙, 충격량-운동량 관계"
+              "src": "card-en-03.png",
+              "alt": "03 Framework 1 and 2: ground reaction force and Newton's 2nd law; the impulse-momentum relationship"
             },
             {
-              "src": "card-04.png",
-              "alt": "04 원리 3·4: 관절 모멘트와 역동역학, 키네틱 체인과 안정성"
+              "src": "card-en-04.png",
+              "alt": "04 Framework 3 and 4: joint moments and inverse dynamics; the kinetic chain and stability"
             },
             {
-              "src": "card-05.png",
-              "alt": "05 수비 자세: 낮은 질량중심, 넓은 기저면, 기울어진 정강이"
+              "src": "card-en-05.png",
+              "alt": "05 Defensive stance: lowered COM, wide base, inclined shank"
             },
             {
-              "src": "card-06.png",
-              "alt": "06 사이드 셔플: 밀어주는 건 앞발이 아니라 남아 있는 뒷발"
+              "src": "card-en-06.png",
+              "alt": "06 Lateral shuffle: the push comes from the trail foot"
             },
             {
-              "src": "card-07.png",
-              "alt": "07 수직 점프: 점프 높이는 이륙 전 순수직 충격량이 정한다"
+              "src": "card-en-07.png",
+              "alt": "07 Vertical jump: jump height is set by vertical impulse before take-off"
             },
             {
-              "src": "card-08.png",
-              "alt": "08 점프슛: 근위에서 원위로, 공까지 에너지를 정확히 전달하는 기술"
+              "src": "card-en-08.png",
+              "alt": "08 Jump shot: proximal-to-distal sequencing delivers energy to the ball"
             },
             {
-              "src": "card-09.png",
-              "alt": "09 커팅과 감속: 끝에서 두 번째 발로 먼저 감속한다"
+              "src": "card-en-09.png",
+              "alt": "09 Cutting and deceleration: skilled players brake on the penultimate step"
             },
             {
-              "src": "card-10.png",
-              "alt": "10 착지: 굽힌 착지와 뻣뻣한 착지, 무릎을 덜 굽힐수록 ACL 부하 증가"
+              "src": "card-en-10.png",
+              "alt": "10 Landing: flexed versus stiff landing; less knee flexion, more ACL load"
             },
             {
-              "src": "card-11.png",
-              "alt": "11 요약: 다섯 동작의 핵심 목표, 자세·전략 해법, 대가"
+              "src": "card-en-11.png",
+              "alt": "11 Summary table: kinetic goal, solution and cost for five movements"
             },
             {
-              "src": "card-12.png",
-              "alt": "12 결론: 경기를 이기게 하는 힘이 관절을 다치게 하는 힘이다"
+              "src": "card-en-12.png",
+              "alt": "12 Conclusion: the forces that win the play are the forces that load the joints"
             }
           ]
         },
